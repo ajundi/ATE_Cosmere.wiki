@@ -12,7 +12,8 @@ One of the most important concepts I learnt from programming veterans are the ma
 1. The level of complexity should remain the same at every level of abstraction. Meaning complexity shouldn't increase nor decrease as we move up or down between the abstraction layers. In simple words, every function should feel similar in complexity as any other more or less.
 2. The complexity shouldn't exceed what can fit in the average programmer's conscious attention. (I know this is subjective and hard to quantify but it is a general rule of thumb. If you felt that you are losing track then that's an indication that you need to introduce a layer of abstraction or refactor a method or two out with a good meaningful name).
 
-
-
+## Programming Veterans
+A lot of the work is inspired by veterans such as [Kevlin Henny](https://en.wikipedia.org/wiki/Kevlin_Henney) [Dave Farley](https://uk.linkedin.com/in/dave-farley-a67927), [Scott Wlaschin](https://scottwlaschin.com/).
+If I deviate from best practices recommended by these individuals then it is mostly due to my own love for experimentation and learning some thing from my experiences.  
   
  
