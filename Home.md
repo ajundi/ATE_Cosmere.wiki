@@ -8,7 +8,7 @@ The ATE Cosmere is a mature C# project that I architected and implemented as par
 The name ATE Cosmere is composed of two parts. ATE is an abbreviation for Automated Test(ing) Equipment. On the other hand "Cosmere" is inspired by one of my favorite authors. In this context it refers to the way this architecture is built with separate modules slowly coming together into a higher level epic. More details on that as the code base is built.
 
 ## Philosophy
-One of the most important concepts I learnt from programming veterans is the main ingredient of scalable software. To have a software that can be easily scaled, is to have a scale-free architecture. To have scale-free architecture on must satisfy at least two criteria:
+One of the most important concepts I learnt from programming veterans are the main ingredients of scalable software. To have a software that can be easily scaled, is to have a scale-free architecture. To have scale-free architecture one must satisfy at least two criteria:
 1. The level of complexity should remain the same at every level of abstraction. Meaning complexity shouldn't increase nor decrease as we move up or down between the abstraction layers. In simple words, every function should feel similar in complexity as any other more or less.
 2. The complexity shouldn't exceed what can fit in the average programmer's conscious attention. (I know this is subjective and hard to quantify but it is a general rule of thumb. If you felt that you are losing track then that's an indication that you need to introduce a layer of abstraction or refactor a method or two out with a good meaningful name).
 
